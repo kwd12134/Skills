@@ -10,4 +10,4 @@
 | [清晰技术表达](clear-technical-communication/SKILL.md) | 用中文解释代码、报告审查结论或润色技术文档 |
 | [项目记忆](project-memory/SKILL.md) | 接手任务时查阅已有决定，或整理会影响后续判断的项目约定和资料入口 |
 
-仓库与 Codex 安装版共用技能规则。涉及现场实现的参考资料采用通用示例。维护 [MES 颜色选择流程案例](coding-and-git-workflow/references/mes-color-flow-case.md) 时，在公开版本中保留业务约束、选择依据和验证范围。
+新增或修改技能时，同步桌面版和 Codex 安装版，校验后使用中文提交信息推送到本仓库。技能正文、调用配置和随附资料均纳入版本管理，现场案例按本地原文同步，包括 [MES 颜色选择流程案例](coding-and-git-workflow/references/mes-color-flow-case.md)。
