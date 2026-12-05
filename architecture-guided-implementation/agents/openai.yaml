@@ -1,0 +1,7 @@
+interface:
+  display_name: "架构分工与现场离线调试"
+  short_description: "用户主导架构与现场关键实现，AI 辅助编写、查证和审查，支持离线调试"
+  default_prompt: "使用 $architecture-guided-implementation，在我主导架构和现场关键实现的前提下，按授权辅助编写、查证和审查，保持调用链可离线理解与调试，新增判断前核对已有保证，避免重复防御，并保留原有规范。"
+
+policy:
+  allow_implicit_invocation: true

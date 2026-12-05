@@ -1,0 +1,7 @@
+interface:
+  display_name: "编码与 Git 交付规范"
+  short_description: "按项目约定编写代码、补全方法注释，并在用户要求提交时审核验证和推送"
+  default_prompt: "使用 $coding-and-git-workflow 按项目约定完成本次开发；如果我要求提交，请先审核验证，按当前授权内容使用中文提交信息提交并推送，再说明问题点并询问是否修改，确认后再处理。"
+
+policy:
+  allow_implicit_invocation: true
