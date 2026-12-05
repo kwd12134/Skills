@@ -1,0 +1,7 @@
+interface:
+  display_name: "AI 主导技术方案与实现"
+  short_description: "由用户按项目点名启用，AI 负责技术选型、功能实现及验收验证"
+  default_prompt: "我为当前项目启用 $ai-led-implementation。请根据我给定的业务目标、运行环境和验收标准，完成技术选型、实现和验证。"
+
+policy:
+  allow_implicit_invocation: false
