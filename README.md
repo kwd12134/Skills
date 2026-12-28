@@ -4,10 +4,10 @@
 
 | 技能 | 何时使用 |
 | --- | --- |
-| [编码与 Git 交付规范](coding-and-git-workflow/SKILL.md) | 编写或审查代码、复用已有实现，以及审核、提交和推送变更 |
+| [编码与 Git 交付规范](coding-and-git-workflow/SKILL.md) | 核对修改范围、调用链与工作区，按来源手工移植，审核验证并按授权提交推送 |
 | [架构分工与现场离线调试](architecture-guided-implementation/SKILL.md) | 确定实现分工、梳理关键调用链，或为现场调试留下依据 |
 | [AI 主导技术方案与实现](ai-led-implementation/SKILL.md) | 仅当用户为当前项目点名启用时，AI 承担技术选型、实现和验证 |
-| [C# 实用补充规范](csharp-practical-guidelines/SKILL.md) | 处理异步 I/O、集合枚举、资源生命周期和动态 JSON 等 C# 问题 |
+| [C# 编码规范](csharp-practical-guidelines/SKILL.md) | 编写、修改、移植或审查 C# 代码时配合编码工作流使用，涵盖命名、复用、失败处理、注释、数据处理和 WPF 等规则 |
 | [清晰技术表达](clear-technical-communication/SKILL.md) | 用中文解释代码、报告审查结论或润色技术文档 |
 | [项目记忆](project-memory/SKILL.md) | 接手任务时查阅已有决定，或整理会影响后续判断的项目约定和资料入口 |
 

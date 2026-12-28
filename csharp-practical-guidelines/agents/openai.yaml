@@ -1,7 +1,7 @@
 interface:
-  display_name: "C# 实用补充规范"
-  short_description: "在既有编码规范下补充常量、异步、流式处理、资源生命周期与 JSON 规则"
-  default_prompt: "使用 $csharp-practical-guidelines 在本次已授权范围内应用相关补充规则，保持原有编码规范并复用项目已有实现。"
+  display_name: "C# 编码规范"
+  short_description: "按项目约定编写和审查 C# 代码，涵盖方法复用、失败处理、注释与 WPF 格式"
+  default_prompt: "使用 $csharp-practical-guidelines 在本次授权范围内编写或审查 C# 代码，沿用项目已有实现和调用约定。"
 
 policy:
   allow_implicit_invocation: true
