@@ -1,0 +1,7 @@
+interface:
+  display_name: "心缓，事快"
+  short_description: "赶进度、反复受阻或想马上拍板时，用一句话帮我稳住节奏，继续推进工作"
+  default_prompt: "用 $steady-work 提醒我心缓，事快。结合手头这件事，给我一个现在就能做的小动作，然后继续工作。"
+
+policy:
+  allow_implicit_invocation: true
