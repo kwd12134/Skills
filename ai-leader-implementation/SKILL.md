@@ -1,5 +1,5 @@
 ---
-name: ai-led-implementation
+name: ai-leader-implementation
 description: "仅供用户为当前项目明确点名启用 Ai-Leader-Implementation（AI 主导技术方案与实现）时使用。用户确定业务目标、运行环境和验收标准，AI 调研并选择技术方案，完成实现和验证。"
 ---
 
